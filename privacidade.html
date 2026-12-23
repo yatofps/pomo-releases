@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — Pomo!</title>
+  <meta name="description" content="Política de Privacidade do Pomo!, timer Pomodoro para Windows com sincronização opcional via Google e Supabase.">
+  <meta name="theme-color" content="#070a1f">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Pomo! — página inicial">
+        <img src="icon.png" width="38" height="38" alt="">
+        <span>Pomo<span class="bang">!</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="index.html#recursos">Recursos</a>
+        <a href="privacidade.html" aria-current="page">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a class="nav-cta" href="https://github.com/yatofps/pomo-releases" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="legal-hero">
+      <div class="wrap">
+        <p class="eyebrow">Pomo!</p>
+        <h1>Política de Privacidade</h1>
+        <p class="legal-meta">
+          <span>Última atualização: 22 de dezembro de 2026</span>
+          <span>Aplicável ao aplicativo Pomo! para Windows e a este site</span>
+        </p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="wrap">
+        <article class="legal-card">
+          <p class="legal-intro">
+            Resumo rápido: o <strong>Pomo!</strong> funciona offline e sem conta. Se você
+            optar por entrar com Google, apenas os dados necessários para autenticação e
+            sincronização do seu progresso são enviados ao servidor. Não há anúncios,
+            venda de dados nem uso para publicidade. Você pode excluir sua conta e os
+            dados sincronizados pelo próprio aplicativo.
+          </p>
+
+          <ul class="legal-index" aria-label="Índice">
+            <li><a href="#resumo">Resumo</a></li>
+            <li><a href="#controlador">Controlador</a></li>
+            <li><a href="#dados-locais">Dados locais</a></li>
+            <li><a href="#conta-google">Login com Google</a></li>
+            <li><a href="#dados-sincronizados">Dados sincronizados</a></li>
+            <li><a href="#compartilhamento">Compartilhamento</a></li>
+            <li><a href="#seguranca">Segurança e retenção</a></li>
+            <li><a href="#seus-direitos">Seus direitos</a></li>
+            <li><a href="#uso-limitado">Uso limitado</a></li>
+            <li><a href="#cookies">Cookies e site</a></li>
+            <li><a href="#alteracoes">Alterações</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+
+          <h2 id="resumo">1. Resumo</h2>
+          <ul>
+            <li><strong>Sem conta obrigatória:</strong> você pode usar todos os recursos locais do Pomo! sem se conectar a serviço nenhum.</li>
+            <li><strong>Sincronização opcional:</strong> o login com Google só acontece quando você clica para entrar em <em>Configurações → Conta e sincronização</em>.</li>
+            <li><strong>Sem publicidade:</strong> não exibimos anúncios, não vendemos dados e não usamos seus dados para publicidade.</li>
+            <li><strong>Controle seu conteúdo:</strong> você pode sair, trocar de conta ou excluir sua conta e os dados sincronizados pelo app.</li>
+            <li><strong>Dados locais continuam locais:</strong> o cenário personalizado da tela inicial (<code>customHomeBg</code>) e o timer em andamento nunca são enviados ao servidor.</li>
+          </ul>
+
+          <h2 id="controlador">2. Quem é responsável</h2>
+          <p>
+            O Pomo! é um aplicativo pessoal desenvolvido e mantido por <strong>Yat0</strong>
+            (<a href="https://github.com/yatofps" target="_blank" rel="noopener">github.com/yatofps</a>).
+            Para fins da Lei Geral de Proteção de Dados (LGPD), o responsável pelo tratamento
+            dos dados descritos nesta política é o desenvolvedor do aplicativo.
+          </p>
+          <p>
+            Canal de contato para privacidade e suporte:
+            <a href="https://github.com/yatofps/pomo-releases/issues" target="_blank" rel="noopener">github.com/yatofps/pomo-releases/issues</a>.
+          </p>
+
+          <h2 id="dados-locais">3. Dados que ficam somente no seu aparelho</h2>
+          <p>
+            O Pomo! é offline-first: tarefas, estatísticas, preferências e metadados de
+            sincronização são salvos primeiro no seu computador, no armazenamento local do
+            WebView2, na pasta de dados do aplicativo
+            (<code>%LOCALAPPDATA%\com.pomodoroflow.desktop</code>).
+          </p>
+          <p>Não são enviados ao servidor de sincronização:</p>
+          <ul>
+            <li>o cenário personalizado da tela inicial (<code>customHomeBg</code>), seja um arquivo de imagem local ou uma URL escolhida por você;</li>
+            <li>o estado do timer em andamento;</li>
+            <li>os arquivos de backup exportados manualmente por você.</li>
+          </ul>
+          <p>
+            Você pode apagar esses dados limpando os dados do aplicativo ou desinstalando-o.
+            Exportações de backup ficam salvas no local que você escolher.
+          </p>
+
+          <h2 id="conta-google">4. Login com Google</h2>
+          <p>
+            Ao optar por entrar com Google, o Pomo! abre o navegador do sistema e utiliza
+            o fluxo OAuth 2.0 com PKCE. A autenticação e o consentimento acontecem nos
+            domínios do Google; o aplicativo nunca recebe nem armazena sua senha do Google.
+          </p>
+          <p>Quando você autoriza o login, o Pomo! recebe do Google:</p>
+          <ul>
+            <li>seu nome de perfil;</li>
+            <li>seu endereço de e-mail;</li>
+            <li>a URL da sua foto de perfil, quando disponível;</li>
+            <li>um identificador da sua conta Google, usado pelo serviço de autenticação para vincular sua sessão.</li>
+          </ul>
+          <p>
+            Esses dados são usados exclusivamente para autenticar você, exibir sua conta na
+            tela de configurações e manter seu progresso sincronizado. Tokens de acesso e
+            renovação ficam selados com a API de Proteção de Dados do Windows (DPAPI) no
+            arquivo <code>sync-session.bin</code>, na pasta de dados do aplicativo
+            (<code>%APPDATA%\com.pomodoroflow.desktop</code>). A sessão também é gerenciada
+            pelo Supabase Auth.
+          </p>
+
+          <h2 id="dados-sincronizados">5. Dados sincronizados (somente se você entrar)</h2>
+          <p>Enquanto você estiver conectado à sua conta, o Pomo! sincroniza:</p>
+          <ul>
+            <li><strong>Configurações do timer e do app:</strong> durações de foco, pausas e ciclos, comportamentos automáticos, alarme, notificações, tema, aparência clara/escura, som, volume e opções dos gráficos;</li>
+            <li><strong>Tarefas:</strong> nome, estimativa, pomodoros concluídos, estado de conclusão, ordem, datas de criação/alteração e marcações de remoção;</li>
+            <li><strong>Estatísticas de foco:</strong> pomodoros, minutos, pausas e pulos por dia e por aparelho;</li>
+            <li><strong>Progresso compartilhado:</strong> sequência atual, melhor sequência, conquistas, dias congelados, gelos, ciclos e desafios concluídos;</li>
+            <li><strong>Metadados de sincronização:</strong> identificador aleatório do aparelho (gerado localmente, sem dados de hardware), horários de atualização e informações de versão para mesclar alterações entre aparelhos.</li>
+          </ul>
+          <p>
+            A finalidade é permitir que você recupere e leve seu progresso entre computadores
+            Windows que usem a mesma conta. O identificador de aparelho e os metadados servem
+            apenas para resolver conflitos e evitar duplicação de dados.
+          </p>
+
+          <h2 id="compartilhamento">6. Compartilhamento e provedores</h2>
+          <p>
+            <strong>Não vendemos, alugamos nem compartilhamos seus dados para publicidade.</strong>
+            Para operar o login e a sincronização, o Pomo! utiliza os seguintes provedores:
+          </p>
+          <ul>
+            <li><strong>Google:</strong> autenticação e consentimento de login (OAuth 2.0 / OpenID Connect);</li>
+            <li><strong>Supabase:</strong> autenticação, banco de dados e hospedagem das páginas de privacidade e termos, em projeto hospedado na infraestrutura do Supabase;</li>
+            <li><strong>GitHub:</strong> downloads, verificações de atualização e canal público de suporte (issues).</li>
+          </ul>
+          <p>
+            Esses provedores podem tratar dados em servidores localizados fora do Brasil.
+            Ao optar por usar a sincronização, você está ciente dessa transferência
+            internacional, necessária para a prestação do serviço. Cada provedor também
+            possui sua própria política de privacidade.
+          </p>
+          <p>
+            Poderemos divulgar dados apenas se isso for exigido por lei, ordem judicial ou
+            para proteger direitos e segurança do aplicativo e de seus usuários.
+          </p>
+
+          <h2 id="seguranca">7. Segurança e retenção</h2>
+          <ul>
+            <li>As comunicações com o Supabase e o Google usam HTTPS.</li>
+            <li>No Supabase, o acesso às tabelas é protegido por regras de segurança em nível de linha (RLS), vinculadas ao usuário autenticado.</li>
+            <li>No Windows, os tokens da sessão são cifrados com DPAPI.</li>
+            <li>Os dados sincronizados são mantidos enquanto sua conta estiver ativa. Ao usar <strong>Excluir conta</strong> no app, a conta Google vinculada e os dados sincronizados do servidor são removidos, mantendo os dados locais do aparelho.</li>
+            <li>O provedor de hospedagem pode manter cópias de segurança técnicas por período limitado, conforme suas práticas operacionais.</li>
+            <li>Se você apenas sair da conta, os dados locais permanecem no computador e os dados sincronizados no servidor são mantidos para quando você entrar novamente.</li>
+          </ul>
+
+          <h2 id="seus-direitos">8. Seus direitos (LGPD)</h2>
+          <p>Nos termos da legislação brasileira aplicável, você pode solicitar:</p>
+          <ul>
+            <li>confirmação da existência de tratamento e acesso aos dados;</li>
+            <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+            <li>exclusão dos dados tratados com base no seu consentimento;</li>
+            <li>portabilidade dos seus dados, por meio da exportação de backup do próprio app;</li>
+            <li>informações sobre as entidades com as quais os dados são compartilhados e sobre a transferência internacional;</li>
+            <li>revogação do consentimento, encerrando a sincronização e excluindo a conta.</li>
+          </ul>
+          <p>
+            Você exerce vários desses direitos diretamente no app — incluindo exportar backup,
+            sair e excluir a conta. Para outras solicitações, abra uma issue no
+            <a href="https://github.com/yatofps/pomo-releases/issues" target="_blank" rel="noopener">repositório de suporte</a>.
+            <strong>Não publique dados pessoais sensíveis em issues públicas:</strong> se
+            precisar tratar de um assunto privado, descreva apenas o pedido e combine um
+            canal reservado. Poderemos solicitar informações razoáveis para confirmar que a
+            solicitação parte do titular da conta.
+          </p>
+
+          <h2 id="uso-limitado">9. Uso limitado dos dados do Google</h2>
+          <p>
+            O uso e a transferência para qualquer outro aplicativo de informações recebidas
+            dos Serviços de API do Google pelo Pomo! estão de acordo com a
+            <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Política de Dados do Usuário dos Serviços de API do Google</a>,
+            incluindo os requisitos de Uso Limitado.
+          </p>
+          <p>
+            Em especial, os dados obtidos do login Google são usados apenas para fornecer e
+            melhorar a funcionalidade de autenticação e sincronização solicitada por você;
+            não são usados para publicidade, não são vendidos e não são lidos por seres
+            humanos, exceto por motivo de segurança, cumprimento de obrigação legal ou com
+            seu consentimento explícito.
+          </p>
+
+          <h2 id="cookies">10. Cookies, site e registros técnicos</h2>
+          <p>
+            As páginas deste site são estáticas e não usam cookies, rastreadores ou
+            ferramentas de análise próprias. O servidor de hospedagem (Supabase) pode
+            registrar dados técnicos de acesso, como endereço IP, data e hora, navegador e
+            página solicitada, para segurança, diagnóstico e funcionamento do serviço. Links
+            para Google, Supabase e GitHub estão sujeitos às políticas desses provedores.
+          </p>
+
+          <h2 id="alteracoes">11. Alterações nesta política</h2>
+          <p>
+            Esta política pode ser atualizada para refletir mudanças no aplicativo ou na
+            legislação. A data de “Última atualização” no topo será revisada sempre que isso
+            ocorrer. Mudanças relevantes serão comunicadas de forma adequada no próprio app
+            ou nesta página.
+          </p>
+
+          <h2 id="contato">12. Contato</h2>
+          <p>
+            Dúvidas, solicitações ou problemas relacionados a privacidade podem ser enviados em
+            <a href="https://github.com/yatofps/pomo-releases/issues" target="_blank" rel="noopener">github.com/yatofps/pomo-releases/issues</a>.
+          </p>
+
+          <nav class="legal-footer-nav" aria-label="Outras páginas">
+            <a class="btn btn-primary" href="index.html">Voltar ao início</a>
+            <a class="btn btn-ghost" href="termos.html">Termos de Serviço</a>
+          </nav>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="footer-brand" href="index.html">
+        <img src="icon.png" width="24" height="24" alt="">
+        Pomo!
+      </a>
+      <nav class="footer-links" aria-label="Links do rodapé">
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="https://github.com/yatofps/pomo-releases/releases/latest" target="_blank" rel="noopener">Downloads</a>
+        <a href="https://github.com/yatofps/pomo-releases/issues" target="_blank" rel="noopener">Suporte</a>
+      </nav>
+      <p class="footer-note">Inspirado no Yato Timer · créditos a Yat0 · © 2026 Pomo!</p>
+    </div>
+  </footer>
+</body>
+</html>
